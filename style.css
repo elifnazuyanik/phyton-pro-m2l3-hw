@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, 'Times New Roman', Times, serif; /* Yazı tipi ailesi */
+    font-size: 20px; /* <p></p> etiketindeki ana yazının boyutu */
+    background-color: #000000; /* Web sayfasının arka plan rengi */
+    color: #280a7c; /* Metin rengi */
+    margin-left: 50px;
+}
+
+h1 {
+    color: #0941a8; /* Başlık rengi */
+    font-size: 40px; /* Başlık yazı tipi boyutu */
+    font-family: Georgia, Arial; /* Başlıkta kullanılan yazı tipi ailesi */
+}
+
+
+img{
+    width:500px;
+    height:500px;
+    margin-left: 90px;
+    margin-top: 50px;
+
+
+
+
+}
